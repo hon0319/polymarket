@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765265679304,
+      "tag": "0000_abandoned_chat",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765265843239,
+      "tag": "0001_unusual_skrulls",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765528481143,
+      "tag": "0002_wonderful_gunslinger",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1765529533150,
+      "tag": "0003_grey_cyclops",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1765529630076,
+      "tag": "0004_fresh_tomorrow_man",
+      "breakpoints": true
+    }
+  ]
+}
